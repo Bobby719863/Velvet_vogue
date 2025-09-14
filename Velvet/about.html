@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Velvet Vogue</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js"></script>
+
+</head>
+<body>
+    <div class="promo-banner">
+        <p>Summer Sale is LIVE! ☀️ Shop up to 50% OFF</p>
+        <button class="promo-close" onclick="this.parentElement.style.display='none'">
+            <i class="bx bx-x"></i>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.php">Velvet Vogue</a>
+                </div>
+
+                <nav class="nav">
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="newarrivals.php" class="nav-link">New Arrivals</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="shop.php" class="nav-link">Shop <i class="bx bx-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <div class="dropdown-content">
+                                    <div class="dropdown-section">
+                                        <h4>Featured</h4>
+                                        <ul>
+                                            <li><a href="SS25 Collection.php">SS25 Collection</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown-section">
+                                        <h4>Clothing</h4>
+                                        <ul>
+                                            <li><a href="shop.php">All Clothing</a></li>
+                                            <li><a href="men.php">Men</a></li>
+                                            <li><a href="women.php">Women</a></li>
+                                            
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown-section">
+                                        <h4>Accessories</h4>
+                                        <ul>
+                                            <li><a href="accessories.php">All Accessories</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="offers.php" class="nav-link">Offers</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.php" class="nav-link">About</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="search-btn">
+                        <i class='bx bx-search'></i>
+                    </button>
+                    <a href="wishlist.php" class="wishlist-btn">
+                        <i class='bx bxs-heart'></i>
+                        <span class="wishlist-count">0</span>
+                    </a>
+                    <a href="Login page/login.html" class="account-btn">
+                        <i class="bx bx-user"></i>
+                    </a>
+                    <a href="cart.php" class="cart-btn">
+                        <i class="bx bx-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-background">
+                <img src="https://rino-pelle.com/cdn/shop/files/Rectangle_960.png?v=1744028163" alt="Sustainable Fashion" class="hero-bg-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1>About us</h1>
+                    <p>Join us in creating a more sustainable future for fashion</p>
+                    <nav class="page-nav">
+                        <ul>
+                            <li><a href="#csr">CSR</a></li>
+                            <li><a href="#product">Product</a></li>
+                            <li><a href="#suppliers">Suppliers</a></li>
+                            <!-- <li><a href="#head-office">Head Office</a></li> -->
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+        <!-- CSR Section -->
+        <section id="csr" class="csr-section">
+            <div class="container">
+                <div class="csr-layout">
+                    <div class="csr-images">
+                        <img src="https://rino-pelle.com/cdn/shop/files/Rectangle_960.png?v=1744028163" alt="Sustainable Fashion" class="csr-main-image">
+                        <img src="https://rino-pelle.com/cdn/shop/files/Artwork_1.png?v=1741174730" alt="Abstract Design" class="csr-overlay-image">
+                    </div>
+                    <div class="csr-content">
+                        <span class="section-subtitle">CSR</span>
+                        <h2>Corporate</h2>
+                        <h3><em>Social Responsibility</em></h3>
+                        <p>The term sustainability cannot be ignored in the fashion industry these days. We are aware of the fashion industry's negative impact on people and the planet. As a brand, we feel the need to take responsibility. We do not identify as a sustainable brand; by definition, the fashion industry is not sustainable. However, we are committed to making better choices every day.</p>
+                        <p>Our "Let's Act" programme takes you through the steps we have taken thus far, as well as future steps we will take to reduce our impact on the environment. We focus on three key areas: the product, the production chain, and the head office.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Section -->
+        <section id="product" class="product-section">
+            <div class="container">
+                <div class="product-layout">
+                    <div class="product-header">
+                        <div class="lets-act-logo">
+                            <img src="https://rino-pelle.com/cdn/shop/files/let_sactlogogroot_2_large.png?v=1744026352" alt="Let's Act Logo" class="logo-image">
+                        </div>
+                        
+                        <div class="product-intro">
+                            <span class="section-subtitle">PRODUCT</span>
+                            <h2>The Product</h2>
+                            <p>Our product is central to our business, and whenever possible, we use more sustainable fibers, as outlined below. We also pay close attention to our packaging choices.</p>
+                            <p><em>You can recognize our Let's Act products by the additional orange hangtag. Click on the link below to see all the products that follow our Let's Act program.</em></p>
+                            <a href="#" class="cta-button">Explore now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-visual">
+                        <img src="https://rino-pelle.com/cdn/shop/files/Artwork_2.png?v=1741179055" alt="Sustainable Materials" class="product-artwork">
+                    </div>
+                </div>
+
+                <div class="product-details">
+                    <div class="detail-section">
+                        <h3>Material</h3>
+                        <p>The use of sustainable materials is constantly evolving. We strive to grow the use of sustainable materials in each collection and we aim to continue this in an upward trend. See below some examples of the materials we use as a more sustainable option.</p>
+                        
+                        <div class="material-item">
+                            <h4>- LENZING™</h4>
+                            <p>A part of our collection is produced with LENZING ECOVERO™, TENCEL™ Modal, or TENCEL™ Lyocell. You can recognize these products by the additional hangtag.</p>
+                            <p>• LENZING™ ECOVERO™ fibers are certified with the widely recognized EU Ecolabel for textile products (license no. AT/016/001). This label is awarded to products that meet high environmental standards.</p>
+                            <p>• TENCEL™ Lyocell and Modal fiber production processes are continuously refined to maximize resource efficiency and minimize environmental impact.</p>
+                        </div>
+
+                        <div class="material-item">
+                            <h4>- Recycled polyester</h4>
+                            <p>Recycled polyester is made from recycled plastic, most commonly sourced from plastic bottles. Producing recycled polyester requires fewer resources compared to regular polyester.</p>
+                        </div>
+
+                        <div class="material-item">
+                            <h4>- Animal welfare</h4>
+                            <p>We only use certified down and mohair, ensuring better practices for the treatment of animals. Additionally, we never use real fur, we only use artificial fur.</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3><em>Packaging Material</em></h3>
+                        <p>60% of our suppliers use solely recycled polyester as plastic packaging for our products. By the end of 2025 we aim it to be 80% of our suppliers.</p>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3><em>Restricted substance list</em></h3>
+                        <p>A Restricted Substances List (RSL) was formulated towards the end of 2023 to prevent chemical pollutants from entering our clothing collections.</p>
+                        <a href="#" class="cta-button">RSL</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Suppliers Section -->
+        <section id="suppliers" class="suppliers-section">
+            <div class="container">
+                <div class="suppliers-layout">
+                    <div class="suppliers-visual">
+                        <img src="https://rino-pelle.com/cdn/shop/files/Artwork_3.png?v=1741181753" alt="Supply Chain" class="suppliers-artwork">
+                    </div>
+                    
+                    <div class="suppliers-content">
+                        <span class="section-subtitle">SUPPLIERS</span>
+                        <h2>Suppliers &</h2>
+                        <h3><em>Production Chain</em></h3>
+                        <p>To better understand where we need improvement in our supply chain, it is crucial to increase its transparency. Our suppliers play a vital role in our success and we strive to build long-term partnerships. Learn more about the steps we have taken so far to enhance our supply chain.</p>
+                    </div>
+                </div>
+
+                <div class="supplier-details">
+                    <div class="detail-section">
+                        <h3>Retraced</h3>
+                        <p>At the end of 2023, we partnered with Retraced. This is an online platform that, among other things, is going to help us make our production chain more transparent.</p>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3><em>Code of Conduct</em></h3>
+                        <p>We formulated our Code of Conduct at the end of 2023. This is a contract that stipulates rules of conduct and conditions that our suppliers must meet in order to start a partnership with us.</p>
+                        <a href="#" class="cta-button">Code of Conduct</a>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3><em>Working conditions</em></h3>
+                        <p>As part of the rules of conduct and conditions mentioned in our Code of Conduct, we require our suppliers to have a valid social research report. We have been a member of the amfori Business Social Compliance Initiative (BSCI) since 2018.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Head Office Section -->
+        <section id="head-office" class="head-office-section">
+            <div class="container">
+                <div class="head-office-layout">
+                    <div class="head-office-image">
+                        <img src="https://rino-pelle.com/cdn/shop/files/head-office-optimized.jpg?v=1741183005" alt="Head Office" class="office-main-image">
+                    </div>
+                    <div class="head-office-content">
+                        <span class="section-subtitle">RINO & PELLE</span>
+                        <h2>HEAD <em>OFFICE</em></h2>
+                        <p>Read here to learn more about how we are consciously working on reducing our environmental impact at our head office.</p>
+                        
+                        <div class="office-details">
+                            <div class="detail-item">
+                                <h4>- Extended Producer Responsibility (EPR)</h4>
+                                <p>Since 1 July 2023, all producers of textiles in the Netherlands are responsible for the waste phase of their products.</p>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <h4>- Made to order</h4>
+                                <p>Made-to-order means that we produce around 80% of our entire production based on only the volume of orders we receive from our retailers.</p>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <h4>- In-house head office atelier</h4>
+                                <p>This allows us to repair clothing with a defect for subsequent wear.</p>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <h4>- Sales Office Lijnden</h4>
+                                <p>Since 2023 we have our own sales office in Lijnden. We have particularly chosen this office as it is located in a building that has an A++++ energy rating.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="reviews-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Customer Reviews</h2>
+                    <p>What our customers say about our sustainability efforts</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <h4>Sarah Johnson</h4>
+                            <div class="star-rating">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                            </div>
+                        </div>
+                        <p>"I love how transparent Rino & Pelle is about their sustainability efforts. The Let's Act program really shows they care about the environment. My LENZING™ ECOVERO™ jacket is beautiful and I feel good wearing it!"</p>
+                        <span class="review-date">March 15, 2024</span>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <h4>Emma Martinez</h4>
+                            <div class="star-rating">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <p>"The quality of their sustainable materials is excellent. I appreciate their commitment to reducing environmental impact. The packaging is also minimal and eco-friendly."</p>
+                        <span class="review-date">February 28, 2024</span>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <h4>Lisa Chen</h4>
+                            <div class="star-rating">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                            </div>
+                        </div>
+                        <p>"Finally, a fashion brand that takes responsibility! The Let's Act products are not only sustainable but also stylish. I'm impressed with their supply chain transparency."</p>
+                        <span class="review-date">January 20, 2024</span>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <h4>Maria Rodriguez</h4>
+                            <div class="star-rating">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <p>"Great to see a brand being honest about sustainability challenges while actively working to improve. Their recycled polyester coats are warm and comfortable."</p>
+                        <span class="review-date">December 10, 2023</span>
+                    </div>
+                </div>
+
+                <!-- Review Form -->
+                <div class="review-form-container">
+                    <h3>Leave a Review</h3>
+                    <form class="review-form">
+                        <div class="form-group">
+                            <label for="reviewer-name">Name</label>
+                            <input type="text" id="reviewer-name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="rating">Rating</label>
+                            <div class="star-rating-input">
+                                <input type="radio" id="star5" name="rating" value="5">
+                                <label for="star5" class="star">★</label>
+                                <input type="radio" id="star4" name="rating" value="4">
+                                <label for="star4" class="star">★</label>
+                                <input type="radio" id="star3" name="rating" value="3">
+                                <label for="star3" class="star">★</label>
+                                <input type="radio" id="star2" name="rating" value="2">
+                                <label for="star2" class="star">★</label>
+                                <input type="radio" id="star1" name="rating" value="1">
+                                <label for="star1" class="star">★</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="review-text">Your Review</label>
+                            <textarea id="review-text" name="review" rows="4" placeholder="Share your thoughts about our sustainability efforts..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit Review</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Component -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Main Footer Content -->
+            <div class="footer-content">
+                <!-- Brand Section -->
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <h3 class="brand-name">Velvet Vogue</h3>
+                    </div>
+                    <p class="brand-description">
+                        LUXURIOUS, CONTEMPORARY APPEAL FOR
+                    </p>
+                    <!-- Social Media Icons -->
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/" class="social-icon" aria-label="Facebook">
+                            <i class="bx bxl-facebook"></i>
+                        </a>
+                        <a href="https://x.com/" class="social-icon" aria-label="Twitter">
+                            <i class="bx bxl-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/" class="social-icon" aria-label="Instagram">
+                            <i class="bx bxl-instagram"></i>
+                        </a>
+                        <a href="https://mail.google.com/" class="social-icon" aria-label="Email">
+                            <i class="bx bx-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation Sections -->
+                <div class="footer-nav">
+                    <!-- Company Section -->
+                    <div class="nav-column">
+                        <h4 class="nav-title">Company</h4>
+                        <ul class="nav-links">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="#">Community</a></li>
+                            <li><a href="#">Testimonial</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Support Section -->
+                    <div class="nav-column">
+                        <h4 class="nav-title">Support</h4>
+                        <ul class="nav-links">
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="https://x.com/">Tweet @ Us</a></li>
+                            <li><a href="#">Feedback</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Us Section -->
+                    <div class="nav-column">
+                        <h4 class="nav-title">Contact Us</h4>
+                        <ul class="nav-links contact-info">
+                            <li class="contact-item">
+                                <i class="bx bx-phone"></i>
+                                <a href="+94760084447">(+94) 76 008 4447</a>
+                            </li>
+                            <li class="contact-item">
+                                <i class="bx bx-envelope"></i>
+                                <a href="mailto:velvetvogue@gmail.com">velvetvogue@mail.com</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        © Copyright by CodeUtil. All rights reserved.
+                    </p>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Use</a>
+                        <a href="#">Legal</a>
+                        <a href="#">Site Map</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
